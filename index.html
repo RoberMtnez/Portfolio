@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PortafolioFrontend</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="logo">&lt;DevPortfolio /&gt;</div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre-mi">Sobre Mí</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Hola, soy <span class="highlight">Roberto Martínez Castro</span></h1>
+            <h2 class="typing-text">Desarrollador <span id="dynamic-text"></span></h2>
+            <p>Actualmente cursando Ingeniería Informática en la USC. Desarrollador especializado en desarrollo frontend y mobile.</p>
+            <a href="#contacto" class="btn">Hablemos</a>
+        </div>
+    </section>
+
+    <section id="sobre-mi">
+        <div class="container">
+            <h2 class="section-title">Sobre Mí</h2>
+            <p class="about-text">
+                Soy un apasionado del desarrollo de software con un enfoque principal en el <strong>Desarrollo Frontend</strong> y la creación de aplicaciones móviles multiplataforma utilizando <strong>Flutter</strong>. Me encanta transformar ideas complejas en interfaces intuitivas y eficientes. Constantemente estoy aprendiendo y adaptándome a las nuevas tecnologías para construir productos de alta calidad.
+            </p>
+        </div>
+    </section>
+
+    <section id="habilidades" class="bg-dark">
+        <div class="container">
+            <h2 class="section-title">Mis Conocimientos</h2>
+            <div class="skills-grid">
+                
+                <div class="skill-category">
+                    <h3>Frontend & Mobile</h3>
+                    <div class="tags">
+                        <span class="tag flutter">Flutter</span>
+                        <span class="tag html">HTML5</span>
+                        <span class="tag css">CSS3</span>
+                        <span class="tag js">JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Lenguajes</h3>
+                    <div class="tags">
+                        <span class="tag dart">Dart</span>
+                        <span class="tag python">Python</span>
+                        <span class="tag c">C</span>
+                        <span class="tag js">JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Herramientas</h3>
+                    <div class="tags">
+                        <span class="tag tool">Git</span>
+                        <span class="tag tool">GitHub</span>
+                        <span class="tag tool">Docker</span>
+                        <span class="tag tool">VS Code</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectos">
+        <div class="container">
+            <h2 class="section-title">Proyectos Destacados</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img">APP IMAGEN</div>
+                    <div class="project-info">
+                        <h3>App Mobile con Flutter</h3>
+                        <p>Aplicación móvil desarrollada con Flutter y Dart. Orientada a la gestión de clientes y rutinas para gimnasios y entrenadores personales a nivel local.
+                            Posibilidad de escalar y de añadir funcionalidades como pagos, reservas, etc.
+                        </p>
+                        <p>Código desactualizado y no disponible actualmente en GitHub.</p>
+                        <a href="#" class="btn-small btn-not-available">Código No Disponible</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">SCRIPT DE ANALISIS WEB</div>
+                    <div class="project-info">
+                        <h3>Proyecto de scraping web</h3>
+                        <p>Desarrollo de un script escalable en Python para extracción de datos de distintas páginas web, analisis matemático
+                        y creación de metricas variables para facilitar el analisis de mercado.</p>
+                        <p>*El scraping es un tema delicado y no se recomienda usar en páginas con contenido delicado.</p>
+                        <a href="#" class="btn-small">Ver Código</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="bg-dark">
+        <div class="container text-center">
+            <h2 class="section-title">¿Trabajamos juntos?</h2>
+            <p>Contacto: <span class="highlight">robercastro2007@gmail.com</span></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Roberto Martínez Castro. Portfolio creado con intención de aprendizaje.</p>
+        <p></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
